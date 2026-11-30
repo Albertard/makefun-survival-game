@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashenwood — Survive Three Nights</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #10160f;
+    color: #f5f0e6;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+  }
+  header {
+    padding: 14px 16px 6px;
+    text-align: center;
+  }
+  header h1 {
+    margin: 0;
+    font-size: 22px;
+    letter-spacing: 0.04em;
+    color: #f2d06b;
+  }
+  header p {
+    margin: 4px 0 0;
+    font-size: 13px;
+    color: #b8c4b0;
+  }
+  #wrap {
+    line-height: 0;
+    border: 2px solid #2e5d43;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.6);
+  }
+  canvas {
+    display: block;
+    width: 1280px;
+    height: 720px;
+    max-width: 96vw;
+    max-height: calc(96vh - 140px);
+    background: #6da85c;
+  }
+  #status {
+    padding: 8px 12px;
+    font-size: 13px;
+    color: #b8c4b0;
+  }
+  footer {
+    padding: 0 16px 16px;
+    font-size: 12px;
+    color: #8a9a82;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Ashenwood — Survive Three Nights</h1>
+  <p>Wren the forager must gather by day, build a campfire, and survive three nights of wolves.</p>
+</header>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+</div>
+<div id="status" role="status">Ashenwood — title</div>
+<footer>WASD move · Click gather / attack / build · 1 campfire · 2 fence · F eat · E feed fire · Esc pause · R restart · M mute</footer>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
